@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设置 - 局域网文件传输工具</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="settings-container">
+            <h1>设置</h1>
+            
+            <!-- 二维码区域 -->
+            <div class="qr-section">
+                <h2>设备连接</h2>
+                <div class="qr-container">
+                    <div class="qr-code">
+                        <img src="{{ qr_code }}" alt="二维码" id="qrImage">
+                    </div>
+                    <div class="qr-info">
+                        <p class="device-name">设备名称: {{ device_name }}</p>
+                        <p class="access-url">访问地址: <span id="accessUrl">{{ access_url }}</span></p>
+                        <button id="copyUrlBtn" class="btn btn-secondary">复制地址</button>
+                        <button id="refreshQrBtn" class="btn btn-secondary">刷新二维码</button>
+                    </div>
+                </div>
+                <p class="qr-help">其他设备扫描二维码或输入地址即可访问</p>
+            </div>
+            
+            <div class="setting-group">
+                <label for="downloadPath">下载位置：</label>
+                <div class="path-input-group">
+                    <input type="text" id="downloadPath" value="{{ download_path }}" readonly class="path-input">
+                    <button id="selectPathBtn" class="btn btn-secondary">选择路径</button>
+                </div>
+                <p class="help-text">选择文件下载保存的目录</p>
+            </div>
+
+            <div class="setting-group">
+                <button id="clearResourcesBtn" class="btn btn-danger">清空公共区域</button>
+                <p class="help-text">清空所有共享的文件和消息</p>
+            </div>
+
+            <div class="setting-actions">
+                <button id="backBtn" class="btn btn-primary">返回主页面</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/settings.js') }}"></script>
+</body>
+</html>

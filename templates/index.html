@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>局域网文件传输工具</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部工具栏 -->
+        <div class="toolbar">
+            <button id="settingsBtn" class="btn btn-primary">设置</button>
+            <div class="device-info">
+                <span id="deviceName">{{ device_name }}</span>
+            </div>
+        </div>
+
+        <!-- 公共资源区 -->
+        <div class="resources-area">
+            <h2>公共资源区</h2>
+            <div id="resourcesList" class="resources-list">
+                <!-- 资源列表将在这里动态加载 -->
+            </div>
+        </div>
+
+        <!-- 输入区域 -->
+        <div class="input-area">
+            <div class="input-group">
+                <input type="text" id="messageInput" placeholder="输入消息或选择文件..." class="message-input">
+                <input type="file" id="fileInput" multiple style="display: none;">
+                <button id="fileSelectBtn" class="btn btn-secondary">选择文件</button>
+                <button id="sendBtn" class="btn btn-primary">发送</button>
+            </div>
+            <div id="selectedFiles" class="selected-files"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
