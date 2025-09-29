@@ -19,6 +19,7 @@
 ```bash
 pip install -r requirements.txt
 ```
+<img width="1282" height="1275" alt="image" src="https://github.com/user-attachments/assets/074b672f-35c8-4d24-adc9-fbb691276bfb" />
 
 ### 2. 运行程序
 
@@ -31,6 +32,7 @@ python app.py
 ## 使用说明
 
 ### 主界面功能
+![Uploading image.png…]()
 
 1. **设置按钮**: 点击进入设置页面
 2. **公共资源区**: 显示所有共享的文件和消息
